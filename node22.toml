@@ -1,0 +1,42 @@
+[parity]
+chain = "config.json"
+base_path = "node2"
+
+[network]
+port = 30302
+bootnodes = [
+"enode://03cd61540898d17a1e9cda28b61b1446bafdfa3285c0031e021865575e9295ee6bed76b7338afffe8bca6ef20178d009459e852d97c624b57c669b4bd1f623c5@192.168.90.45:30300",
+"enode://f1c7fd97580768e887a32ececc68645dd225d1c6bc34f9337af6d02916ce7e27f0cd5c858e59cdb595f9576dbe56acd75acfd638b0e6cb69809e2cce2997b745@192.168.90.45:30301"
+]
+
+[rpc]
+port = 8545
+apis = ["all"]
+cors = ["all"]
+interface = "0.0.0.0"
+#interface = "all"
+
+[websockets]
+disable = false
+apis = ["all"]
+port = 8546
+
+#[misc]
+#log_file = "trace/logfile_trace.log"
+#logging = "debug"
+
+[account]
+unlock = ["0xb4548770c0fc1072e5b25d5d881ca1b6e6fc9a53"]
+password=["node.pwd"]
+
+[mining]
+engine_signer = "0xb4548770c0fc1072e5b25d5d881ca1b6e6fc9a53"
+# New pending block will be created for all transactions (both local and external).
+reseal_on_txs = "none"
+# Prepare a block to seal even when there are no miners connected.
+force_sealing = true
+#usd_per_tx = "0"
+min_gas_price = 10000000000
+tx_time_limit = 30000
+price_update_period = "2 minutes"
+

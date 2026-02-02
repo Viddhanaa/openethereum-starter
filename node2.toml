@@ -1,0 +1,16 @@
+[parity]
+chain = "config.json"
+base_path = "node2"
+
+[network]
+port = 30302
+
+[rpc]
+port = 80
+apis = ["all"]
+cors = ["all"]
+
+[websockets]
+disable = false
+port = 8546
+interface = "local"
